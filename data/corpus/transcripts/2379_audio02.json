@@ -1,0 +1,38 @@
+{
+  "text": " Aku butuh travel umrah simpel tapi inklud Madinah Visib.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku butuh travel umrah simpel tapi inklud Madinah Visib.",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        3147,
+        1105,
+        15688,
+        1034,
+        20071,
+        23901,
+        11276,
+        1471,
+        5326,
+        259,
+        545,
+        10410,
+        897,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5399359226226806,
+      "compression_ratio": 0.875,
+      "no_speech_prob": 0.1536584049463272
+    }
+  ]
+}

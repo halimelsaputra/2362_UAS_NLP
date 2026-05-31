@@ -1,0 +1,58 @@
+[
+  {
+    "request_id": "10a933a991364d589c4ce9a38f428324",
+    "started_at": "2026-05-31T00:48:00.556402+00:00",
+    "input": {
+      "filename": "2351_audio16_fixed.wav",
+      "content_type": "audio/wav",
+      "mode": "preserve",
+      "size_bytes": 279288
+    },
+    "status": "success",
+    "stt": {
+      "text": "Guide aku cara pilih hotel di Makkah, dekat haram, dengan budget terbatas.",
+      "language": "id",
+      "segment_count": 6
+    },
+    "llm": {
+      "response_text": "Untuk pilih hotel di Makkah dekat Haram dengan budget terbatas, pertama selalu cek location-nya di peta online, lihat walking distance ke Masjidil Haram. Lalu, usahakan booking jauh-jauh hari, apalagi kalau mau pas peak season, biar dapat harga yang lebih oke. Jangan lupa untuk compare prices di beberapa platform atau travel agent, sometimes ada promo bagus. Consider juga hotel dengan rating bintang 3 atau 4, biasanya lebih affordable dan comfort-nya masih acceptable. Selalu read reviews dari traveler lain untuk memastikan kualitas dan lokasi.",
+      "fallback_used": false,
+      "reason": null,
+      "model": "gemini-2.5-flash"
+    },
+    "tts": {
+      "output_filename": "10a933a991364d589c4ce9a38f428324_response.wav",
+      "media_type": "audio/wav"
+    },
+    "finished_at": "2026-05-31T00:48:30.237817+00:00",
+    "duration_seconds": 29.681
+  },
+  {
+    "request_id": "8190c3474d8f406c94694d0cb4f827c6",
+    "started_at": "2026-05-31T12:47:31.520519+00:00",
+    "input": {
+      "filename": "2307_audio02.wav",
+      "content_type": "audio/wav",
+      "mode": "english",
+      "size_bytes": 416271
+    },
+    "status": "success",
+    "stt": {
+      "text": "Aku butuh travel omrah, simple, tapi include Madinah Visit.",
+      "language": "id",
+      "segment_count": 8
+    },
+    "llm": {
+      "response_text": "You are looking for a simple Umrah travel package that also includes a visit to Madinah. I can help you find options for that.",
+      "fallback_used": false,
+      "reason": null,
+      "model": "gemini-2.5-flash"
+    },
+    "tts": {
+      "output_filename": "8190c3474d8f406c94694d0cb4f827c6_response.wav",
+      "media_type": "audio/wav"
+    },
+    "finished_at": "2026-05-31T12:47:59.398156+00:00",
+    "duration_seconds": 27.878
+  }
+]

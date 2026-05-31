@@ -1,0 +1,37 @@
+{
+  "text": " Mungkin buk transport min makah ila madinah untuk besok",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.66,
+      "text": " Mungkin buk transport min makah ila madinah untuk besok",
+      "tokens": [
+        50364,
+        376,
+        26105,
+        758,
+        74,
+        5495,
+        923,
+        963,
+        545,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        12711,
+        4097,
+        453,
+        50647
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5465032175967568,
+      "compression_ratio": 0.9649122807017544,
+      "no_speech_prob": 0.0646551102399826
+    }
+  ]
+}

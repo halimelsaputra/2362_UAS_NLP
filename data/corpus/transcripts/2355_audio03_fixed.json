@@ -1,0 +1,43 @@
+{
+  "text": " Bolehkah anda bantu saya menyesuaikan transport dari Jedah ke Madinah esok?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Bolehkah anda bantu saya menyesuaikan transport dari Jedah ke Madinah esok?",
+      "tokens": [
+        50364,
+        3286,
+        14557,
+        37605,
+        21851,
+        272,
+        47846,
+        9160,
+        1706,
+        2346,
+        4398,
+        16048,
+        5495,
+        15597,
+        27076,
+        545,
+        803,
+        5326,
+        259,
+        545,
+        785,
+        453,
+        30,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4871419906616211,
+      "compression_ratio": 1.0273972602739727,
+      "no_speech_prob": 0.2655358910560608
+    }
+  ]
+}

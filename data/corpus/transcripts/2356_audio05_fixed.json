@@ -1,0 +1,61 @@
+{
+  "text": " Ya Akhi uridu tools iconic j established this rosewood Bual bis hollow Aater Fu Lettemubashira",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.26,
+      "text": " Ya Akhi uridu tools iconic j established this rosewood",
+      "tokens": [
+        50364,
+        6080,
+        9629,
+        4954,
+        4038,
+        327,
+        84,
+        3873,
+        15762,
+        361,
+        7545,
+        341,
+        10895,
+        6092,
+        50627
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.933593241373698,
+      "compression_ratio": 1.119047619047619,
+      "no_speech_prob": 0.04125208035111427
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.26,
+      "end": 16.94,
+      "text": " Bual bis hollow Aater Fu Lettemubashira",
+      "tokens": [
+        50627,
+        4078,
+        304,
+        7393,
+        23972,
+        316,
+        771,
+        12807,
+        961,
+        18275,
+        836,
+        1299,
+        4271,
+        51211
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.933593241373698,
+      "compression_ratio": 1.119047619047619,
+      "no_speech_prob": 0.04125208035111427
+    }
+  ]
+}

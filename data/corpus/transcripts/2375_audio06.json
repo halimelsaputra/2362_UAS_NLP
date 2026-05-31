@@ -1,0 +1,40 @@
+{
+  "text": " Uri du erenj transport min jeddah ila madinah kodan.",
+  "language": "jw",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.0,
+      "text": " Uri du erenj transport min jeddah ila madinah kodan.",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        1189,
+        268,
+        73,
+        5495,
+        923,
+        5232,
+        40232,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        350,
+        378,
+        282,
+        13,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6169571009549227,
+      "compression_ratio": 0.9122807017543859,
+      "no_speech_prob": 0.2882537245750427
+    }
+  ]
+}

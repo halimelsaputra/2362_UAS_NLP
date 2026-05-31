@@ -1,0 +1,60 @@
+{
+  "text": " Ya Airi, wanted to do the next j acceptable book flight!hd can you help me with my schedule schedule?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.38,
+      "end": 6.74,
+      "text": " Ya Airi, wanted to do the next j acceptable book flight!",
+      "tokens": [
+        50383,
+        6080,
+        316,
+        12988,
+        11,
+        1415,
+        281,
+        360,
+        264,
+        958,
+        361,
+        15513,
+        1446,
+        7018,
+        0,
+        50701
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.5915258999528556,
+      "compression_ratio": 1.1348314606741574,
+      "no_speech_prob": 0.3980102837085724
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.74,
+      "end": 12.02,
+      "text": "hd can you help me with my schedule schedule?",
+      "tokens": [
+        50701,
+        20272,
+        393,
+        291,
+        854,
+        385,
+        365,
+        452,
+        7567,
+        7567,
+        30,
+        50965
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.5915258999528556,
+      "compression_ratio": 1.1348314606741574,
+      "no_speech_prob": 0.3980102837085724
+    }
+  ]
+}

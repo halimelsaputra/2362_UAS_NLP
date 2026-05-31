@@ -1,0 +1,36 @@
+{
+  "text": " Bagaimana proses PISA Saudi untuk umrah dari Indonesia sekarang?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.84,
+      "text": " Bagaimana proses PISA Saudi untuk umrah dari Indonesia sekarang?",
+      "tokens": [
+        50364,
+        363,
+        9286,
+        36497,
+        582,
+        4201,
+        430,
+        26183,
+        18121,
+        12711,
+        1105,
+        15688,
+        15597,
+        16879,
+        29047,
+        30,
+        50656
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.33477210998535156,
+      "compression_ratio": 0.9552238805970149,
+      "no_speech_prob": 0.04686450958251953
+    }
+  ]
+}

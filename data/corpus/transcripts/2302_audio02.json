@@ -1,0 +1,38 @@
+{
+  "text": " Aku butuh Transval Umrah Simpal tapi include Madinah Visit.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Aku butuh Transval Umrah Simpal tapi include Madinah Visit.",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        6531,
+        3337,
+        3301,
+        15688,
+        3998,
+        31862,
+        23901,
+        4090,
+        5326,
+        259,
+        545,
+        10410,
+        270,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4920018196105957,
+      "compression_ratio": 0.8805970149253731,
+      "no_speech_prob": 0.29856109619140625
+    }
+  ]
+}

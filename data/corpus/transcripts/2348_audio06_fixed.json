@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport Menjeda ilamadina Hauden",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu Range Transport Menjeda ilamadina Hauden",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        6685,
+        73,
+        8801,
+        1930,
+        335,
+        345,
+        1426,
+        389,
+        3751,
+        268,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.825418684217665,
+      "compression_ratio": 0.8518518518518519,
+      "no_speech_prob": 0.4849410355091095
+    }
+  ]
+}

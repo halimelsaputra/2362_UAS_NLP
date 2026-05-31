@@ -1,0 +1,36 @@
+{
+  "text": " Apa perbedaan umrah dan haji secara detail dalam Islam?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.5,
+      "text": " Apa perbedaan umrah dan haji secara detail dalam Islam?",
+      "tokens": [
+        50364,
+        37831,
+        680,
+        2883,
+        21326,
+        1105,
+        15688,
+        3277,
+        324,
+        4013,
+        907,
+        2419,
+        2607,
+        23063,
+        8571,
+        30,
+        50639
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32892396714952254,
+      "compression_ratio": 0.9322033898305084,
+      "no_speech_prob": 0.08604732155799866
+    }
+  ]
+}

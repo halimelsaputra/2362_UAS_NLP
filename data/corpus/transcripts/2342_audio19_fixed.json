@@ -1,0 +1,38 @@
+{
+  "text": " Ah, iya nan saya bingung mulai dari mana untuk umrah.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Ah, iya nan saya bingung mulai dari mana untuk umrah.",
+      "tokens": [
+        50364,
+        2438,
+        11,
+        741,
+        3016,
+        14067,
+        9160,
+        272,
+        278,
+        1063,
+        14077,
+        1301,
+        15597,
+        21225,
+        12711,
+        1105,
+        15688,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3600112199783325,
+      "compression_ratio": 0.8983050847457628,
+      "no_speech_prob": 0.2411682903766632
+    }
+  ]
+}

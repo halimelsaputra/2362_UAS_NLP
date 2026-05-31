@@ -1,0 +1,38 @@
+{
+  "text": " Uri du arad san spot min jeddah ila madi nah goddon",
+  "language": "jw",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.7,
+      "text": " Uri du arad san spot min jeddah ila madi nah goddon",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        594,
+        345,
+        6645,
+        4008,
+        923,
+        5232,
+        40232,
+        1930,
+        64,
+        5244,
+        72,
+        17170,
+        3044,
+        13966,
+        50599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9856514930725098,
+      "compression_ratio": 0.9444444444444444,
+      "no_speech_prob": 0.17427808046340942
+    }
+  ]
+}

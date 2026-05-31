@@ -1,0 +1,191 @@
+{
+  "text": " Ya , aku sudah buka-buku yangima U Pittsburgh al Qalam Saya berhasil membantu k occupied at Nigah dengan制度ę防怕 Dan ampun sterak Senang sekali sukses Semoga supermarket kitakopôn",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.06,
+      "end": 3.7800000000000002,
+      "text": " Ya , aku sudah buka-buku yangima",
+      "tokens": [
+        50367,
+        6080,
+        3182,
+        21093,
+        24940,
+        758,
+        2330,
+        12,
+        65,
+        24164,
+        5581,
+        4775,
+        50553
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.7800000000000002,
+      "end": 5.6000000000000005,
+      "text": " U Pittsburgh al Qalam",
+      "tokens": [
+        50553,
+        624,
+        33626,
+        419,
+        1249,
+        23819,
+        50644
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.6000000000000005,
+      "end": 7.38,
+      "text": " Saya berhasil membantu k occupied at Nigah",
+      "tokens": [
+        50644,
+        16568,
+        5948,
+        12438,
+        388,
+        27942,
+        47846,
+        350,
+        19629,
+        412,
+        39554,
+        545,
+        50733
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.38,
+      "end": 9.3,
+      "text": " dengan制度ę防怕",
+      "tokens": [
+        50733,
+        13877,
+        25491,
+        13127,
+        1274,
+        35863,
+        21164,
+        50829
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.0,
+      "end": 12.700000000000001,
+      "text": " Dan ampun sterak",
+      "tokens": [
+        50864,
+        3394,
+        18648,
+        409,
+        18924,
+        514,
+        50999
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 13.38,
+      "end": 16.06,
+      "text": " Senang sekali",
+      "tokens": [
+        51033,
+        3862,
+        656,
+        45016,
+        51167
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 16.06,
+      "end": 19.42,
+      "text": " sukses",
+      "tokens": [
+        51167,
+        459,
+        1694,
+        279,
+        51335
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 23.2,
+      "end": 26.54,
+      "text": " Semoga supermarket kitakop",
+      "tokens": [
+        51524,
+        14421,
+        9833,
+        25180,
+        8965,
+        43855,
+        51691
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 26.580000000000002,
+      "end": 29.060000000000002,
+      "text": "ôn",
+      "tokens": [
+        51693,
+        17140,
+        51817
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.607829938616072,
+      "compression_ratio": 1.1341463414634145,
+      "no_speech_prob": 0.23530949652194977
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "text": " Unidu Range Transport Minjidah Ila Madinah Gwadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Unidu Range Transport Minjidah Ila Madinah Gwadan",
+      "tokens": [
+        50364,
+        1156,
+        327,
+        84,
+        33778,
+        22309,
+        2829,
+        73,
+        327,
+        545,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        460,
+        86,
+        11338,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5465088367462159,
+      "compression_ratio": 0.8596491228070176,
+      "no_speech_prob": 0.025600144639611244
+    }
+  ]
+}

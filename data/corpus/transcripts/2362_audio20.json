@@ -1,0 +1,39 @@
+{
+  "text": " Translate ke English. Aku mau pergi ke Mekah minggu depan.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Translate ke English. Aku mau pergi ke Mekah minggu depan.",
+      "tokens": [
+        50364,
+        6531,
+        17593,
+        803,
+        3669,
+        13,
+        41120,
+        22074,
+        46857,
+        803,
+        376,
+        916,
+        545,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        13,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3254908834184919,
+      "compression_ratio": 0.90625,
+      "no_speech_prob": 0.32866767048835754
+    }
+  ]
+}

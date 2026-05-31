@@ -1,0 +1,34 @@
+{
+  "text": " Aku butuh travel umrah simpel tapi include marina visit",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku butuh travel umrah simpel tapi include marina visit",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        3147,
+        1105,
+        15688,
+        1034,
+        20071,
+        23901,
+        4090,
+        1849,
+        1426,
+        3441,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.48431596159935,
+      "compression_ratio": 0.9482758620689655,
+      "no_speech_prob": 0.12035610526800156
+    }
+  ]
+}

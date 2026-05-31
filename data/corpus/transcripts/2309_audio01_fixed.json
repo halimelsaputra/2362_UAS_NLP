@@ -1,0 +1,55 @@
+{
+  "text": " Aku mau book fly ke Jeddah minggu depan. Bisa bantu schedule.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.06,
+      "text": " Aku mau book fly ke Jeddah minggu depan.",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        1446,
+        3603,
+        803,
+        27076,
+        40232,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        13,
+        50517
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3441235621770223,
+      "compression_ratio": 0.9104477611940298,
+      "no_speech_prob": 0.0744924247264862
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.12,
+      "end": 4.86,
+      "text": " Bisa bantu schedule.",
+      "tokens": [
+        50520,
+        363,
+        3837,
+        272,
+        47846,
+        7567,
+        13,
+        50607
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3441235621770223,
+      "compression_ratio": 0.9104477611940298,
+      "no_speech_prob": 0.0744924247264862
+    }
+  ]
+}

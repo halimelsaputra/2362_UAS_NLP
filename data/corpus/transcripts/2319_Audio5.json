@@ -1,0 +1,25 @@
+{
+  "text": " Yan, saya nak",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.74,
+      "text": " Yan, saya nak",
+      "tokens": [
+        50364,
+        13633,
+        11,
+        9160,
+        20332,
+        50851
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.4943370819091797,
+      "compression_ratio": 0.6190476190476191,
+      "no_speech_prob": 0.17424799501895905
+    }
+  ]
+}

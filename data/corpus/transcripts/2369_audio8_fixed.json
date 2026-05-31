@@ -1,0 +1,42 @@
+{
+  "text": " Berhidup kejual trip Min Jeddah ilamakkah bukros sabah.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Berhidup kejual trip Min Jeddah ilamakkah bukros sabah.",
+      "tokens": [
+        50364,
+        5637,
+        71,
+        327,
+        1010,
+        803,
+        73,
+        901,
+        4931,
+        2829,
+        27076,
+        40232,
+        1930,
+        335,
+        514,
+        37605,
+        758,
+        74,
+        2635,
+        5560,
+        545,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7897986570994059,
+      "compression_ratio": 0.873015873015873,
+      "no_speech_prob": 0.29484519362449646
+    }
+  ]
+}

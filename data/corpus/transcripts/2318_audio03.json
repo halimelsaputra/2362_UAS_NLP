@@ -1,0 +1,41 @@
+{
+  "text": " Can you help? Aku arrange transport dari Jedah ke Madinah, Tumuruh.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Can you help? Aku arrange transport dari Jedah ke Madinah, Tumuruh.",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        30,
+        41120,
+        9424,
+        5495,
+        15597,
+        27076,
+        545,
+        803,
+        5326,
+        259,
+        545,
+        11,
+        314,
+        449,
+        374,
+        3232,
+        13,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4197098690530528,
+      "compression_ratio": 0.9178082191780822,
+      "no_speech_prob": 0.3419238030910492
+    }
+  ]
+}

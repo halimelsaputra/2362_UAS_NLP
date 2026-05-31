@@ -1,0 +1,38 @@
+{
+  "text": " Uridu Range Transport Min Jeddah Ila Madinah, Godan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.5,
+      "text": " Uridu Range Transport Min Jeddah Ila Madinah, Godan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        2829,
+        27076,
+        40232,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        11,
+        460,
+        378,
+        282,
+        50689
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6615214347839355,
+      "compression_ratio": 0.864406779661017,
+      "no_speech_prob": 0.548005223274231
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "text": " Can you help aku arrange transport dari Jedah ke Madinah to Muro?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.72,
+      "text": " Can you help aku arrange transport dari Jedah ke Madinah to Muro?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        21093,
+        9424,
+        5495,
+        15597,
+        27076,
+        545,
+        803,
+        5326,
+        259,
+        545,
+        281,
+        376,
+        7052,
+        30,
+        50600
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3213226079940796,
+      "compression_ratio": 0.9701492537313433,
+      "no_speech_prob": 0.06390083581209183
+    }
+  ]
+}

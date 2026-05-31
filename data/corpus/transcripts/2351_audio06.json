@@ -1,0 +1,117 @@
+{
+  "text": " Esp perjalanan itu ber Dongk closer ke Madinah reads Meskipun dulu ia bertahan sehinggaб mayonnaise Нет, tidak the Tidak ada",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.2,
+      "text": " Esp perjalanan itu ber Dongk closer ke Madinah reads",
+      "tokens": [
+        50364,
+        24978,
+        680,
+        73,
+        14163,
+        282,
+        9032,
+        5948,
+        13609,
+        74,
+        4966,
+        803,
+        5326,
+        259,
+        545,
+        15700,
+        50624
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.58065128326416,
+      "compression_ratio": 1.1228070175438596,
+      "no_speech_prob": 0.37771642208099365
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.44,
+      "end": 11.22,
+      "text": " Meskipun dulu ia bertahan sehinggaб",
+      "tokens": [
+        50686,
+        17485,
+        74,
+        647,
+        409,
+        31643,
+        20721,
+        50098,
+        21436,
+        369,
+        571,
+        3680,
+        1552,
+        50925
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.58065128326416,
+      "compression_ratio": 1.1228070175438596,
+      "no_speech_prob": 0.37771642208099365
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 11.74,
+      "end": 15.9,
+      "text": " mayonnaise",
+      "tokens": [
+        50951,
+        34406,
+        51159
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.58065128326416,
+      "compression_ratio": 1.1228070175438596,
+      "no_speech_prob": 0.37771642208099365
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 15.98,
+      "end": 20.92,
+      "text": " Нет, tidak the",
+      "tokens": [
+        51163,
+        21249,
+        11,
+        18943,
+        264,
+        51410
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.58065128326416,
+      "compression_ratio": 1.1228070175438596,
+      "no_speech_prob": 0.37771642208099365
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 21.12,
+      "end": 25.94,
+      "text": " Tidak ada",
+      "tokens": [
+        51420,
+        314,
+        327,
+        514,
+        11063,
+        51661
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.58065128326416,
+      "compression_ratio": 1.1228070175438596,
+      "no_speech_prob": 0.37771642208099365
+    }
+  ]
+}

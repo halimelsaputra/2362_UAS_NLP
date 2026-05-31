@@ -1,0 +1,35 @@
+{
+  "text": " Uridu Range Transport menjadilah Madinah Warden",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " Uridu Range Transport menjadilah Madinah Warden",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        33778,
+        22309,
+        1706,
+        73,
+        345,
+        45014,
+        5326,
+        259,
+        545,
+        23794,
+        268,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6754990185008329,
+      "compression_ratio": 0.8545454545454545,
+      "no_speech_prob": 0.13344253599643707
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "text": " Jelaskan step by step cara booking flight ke Jedah secara online.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Jelaskan step by step cara booking flight ke Jedah secara online.",
+      "tokens": [
+        50364,
+        508,
+        338,
+        3863,
+        282,
+        1823,
+        538,
+        1823,
+        10962,
+        34424,
+        7018,
+        803,
+        27076,
+        545,
+        907,
+        2419,
+        2950,
+        13,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2946832895278931,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.2283770889043808
+    }
+  ]
+}

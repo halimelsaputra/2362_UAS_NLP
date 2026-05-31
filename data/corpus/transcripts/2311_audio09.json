@@ -1,0 +1,36 @@
+{
+  "text": " Mungkin buk transport Minmaka ilamadina untuk besok",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Mungkin buk transport Minmaka ilamadina untuk besok",
+      "tokens": [
+        50364,
+        376,
+        26105,
+        758,
+        74,
+        5495,
+        2829,
+        76,
+        7849,
+        1930,
+        335,
+        345,
+        1426,
+        12711,
+        4097,
+        453,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.48202355702718097,
+      "compression_ratio": 0.9272727272727272,
+      "no_speech_prob": 0.023754052817821503
+    }
+  ]
+}

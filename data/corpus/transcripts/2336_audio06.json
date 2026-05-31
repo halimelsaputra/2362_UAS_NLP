@@ -1,0 +1,37 @@
+{
+  "text": " uridu range transport menjedah ila madinah agadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " uridu range transport menjedah ila madinah agadan",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        3613,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        623,
+        11338,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5555808418675473,
+      "compression_ratio": 0.9423076923076923,
+      "no_speech_prob": 0.395891934633255
+    }
+  ]
+}

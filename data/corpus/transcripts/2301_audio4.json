@@ -1,0 +1,33 @@
+{
+  "text": " Explain step by step cara apply visa Saudi dengan benar.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.6000000000000005,
+      "text": " Explain step by step cara apply visa Saudi dengan benar.",
+      "tokens": [
+        50364,
+        39574,
+        1823,
+        538,
+        1823,
+        10962,
+        3079,
+        18589,
+        18121,
+        13877,
+        3271,
+        289,
+        13,
+        50694
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39389378229777017,
+      "compression_ratio": 0.9491525423728814,
+      "no_speech_prob": 0.0490516722202301
+    }
+  ]
+}

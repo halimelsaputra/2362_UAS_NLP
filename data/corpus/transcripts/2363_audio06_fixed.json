@@ -1,0 +1,37 @@
+{
+  "text": " uridu range transport menjedah ila Madinah Radan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.7,
+      "text": " uridu range transport menjedah ila Madinah Radan",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        3613,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        9654,
+        282,
+        50599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6232074938322368,
+      "compression_ratio": 0.8727272727272727,
+      "no_speech_prob": 0.03782784938812256
+    }
+  ]
+}

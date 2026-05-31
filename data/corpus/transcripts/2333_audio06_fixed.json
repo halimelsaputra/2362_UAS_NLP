@@ -1,0 +1,37 @@
+{
+  "text": " Orido Arrange Transport Minjeda Ila Madinah Wodan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Orido Arrange Transport Minjeda Ila Madinah Wodan",
+      "tokens": [
+        50364,
+        1610,
+        2925,
+        1587,
+        14521,
+        22309,
+        2829,
+        73,
+        8801,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        343,
+        378,
+        282,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7619894429257041,
+      "compression_ratio": 0.8596491228070176,
+      "no_speech_prob": 0.0469389408826828
+    }
+  ]
+}

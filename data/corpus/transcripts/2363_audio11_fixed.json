@@ -1,0 +1,35 @@
+{
+  "text": " Rapan fasting di Ramadan itu wajib bagi muslim.",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Rapan fasting di Ramadan itu wajib bagi muslim.",
+      "tokens": [
+        50364,
+        497,
+        3140,
+        22371,
+        1026,
+        39848,
+        9032,
+        261,
+        1805,
+        897,
+        3411,
+        72,
+        1038,
+        4197,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3778993382173426,
+      "compression_ratio": 0.8867924528301887,
+      "no_speech_prob": 0.02074587717652321
+    }
+  ]
+}

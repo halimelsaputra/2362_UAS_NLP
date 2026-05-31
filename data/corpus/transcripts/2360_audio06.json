@@ -1,0 +1,37 @@
+{
+  "text": " Uridu Range Transport Menjeda ilam Madinah Gordhan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu Range Transport Menjeda ilam Madinah Gordhan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        6685,
+        73,
+        8801,
+        1930,
+        335,
+        5326,
+        259,
+        545,
+        460,
+        765,
+        3451,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6738051866230211,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.31453078985214233
+    }
+  ]
+}

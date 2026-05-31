@@ -1,0 +1,38 @@
+{
+  "text": " Uri dulu range transport menjedah ilam adina wadan.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uri dulu range transport menjedah ilam adina wadan.",
+      "tokens": [
+        50364,
+        624,
+        470,
+        31643,
+        3613,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        335,
+        614,
+        1426,
+        261,
+        345,
+        282,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8124654769897461,
+      "compression_ratio": 0.8947368421052632,
+      "no_speech_prob": 0.15717901289463043
+    }
+  ]
+}

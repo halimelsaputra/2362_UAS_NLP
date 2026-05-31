@@ -1,0 +1,39 @@
+{
+  "text": " Uridu Arrange Transport Minjadah ila Madinah Kodan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Uridu Arrange Transport Minjadah ila Madinah Kodan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        1587,
+        14521,
+        22309,
+        2829,
+        73,
+        345,
+        545,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        591,
+        378,
+        282,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7334743227277484,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.34717491269111633
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "text": " uridu range transport minjid dah ilama Dina Koden",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.64,
+      "text": " uridu range transport minjid dah ilama Dina Koden",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        3613,
+        5495,
+        923,
+        73,
+        327,
+        16800,
+        1930,
+        2404,
+        413,
+        1426,
+        591,
+        33482,
+        50596
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.8618319299485948,
+      "compression_ratio": 0.8909090909090909,
+      "no_speech_prob": 0.46664488315582275
+    }
+  ]
+}

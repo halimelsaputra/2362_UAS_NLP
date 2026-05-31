@@ -1,0 +1,38 @@
+{
+  "text": " Uri du arrange transport minjid dah ila Madinah Wodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " Uri du arrange transport minjid dah ila Madinah Wodan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        9424,
+        5495,
+        923,
+        73,
+        327,
+        16800,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        343,
+        378,
+        282,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7733613967895507,
+      "compression_ratio": 0.9298245614035088,
+      "no_speech_prob": 0.1157936230301857
+    }
+  ]
+}

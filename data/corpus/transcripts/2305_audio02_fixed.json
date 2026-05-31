@@ -1,0 +1,35 @@
+{
+  "text": " Aku butuh travel umrah simpel tapi include mandina visit.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Aku butuh travel umrah simpel tapi include mandina visit.",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        3147,
+        1105,
+        15688,
+        1034,
+        20071,
+        23901,
+        4090,
+        7411,
+        1426,
+        3441,
+        13,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4454060442307416,
+      "compression_ratio": 0.9344262295081968,
+      "no_speech_prob": 0.07092243432998657
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "text": " Urihidu areng transport menjadah ilam adina gadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Urihidu areng transport menjadah ilam adina gadan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        71,
+        327,
+        84,
+        366,
+        872,
+        5495,
+        1706,
+        73,
+        345,
+        545,
+        1930,
+        335,
+        614,
+        1426,
+        290,
+        11338,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8086269923618862,
+      "compression_ratio": 0.9074074074074074,
+      "no_speech_prob": 0.20041091740131378
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "text": " Book fly ke Jedah lalu lanjut ke Madinah. Schedule terbaik apal.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Book fly ke Jedah lalu lanjut ke Madinah.",
+      "tokens": [
+        50364,
+        9476,
+        3603,
+        803,
+        27076,
+        545,
+        287,
+        4929,
+        9326,
+        44090,
+        803,
+        5326,
+        259,
+        545,
+        13,
+        50514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4570630744651512,
+      "compression_ratio": 0.9142857142857143,
+      "no_speech_prob": 0.3671208620071411
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.0,
+      "end": 5.0,
+      "text": " Schedule terbaik apal.",
+      "tokens": [
+        50514,
+        44926,
+        2271,
+        1796,
+        4231,
+        1035,
+        1882,
+        304,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4570630744651512,
+      "compression_ratio": 0.9142857142857143,
+      "no_speech_prob": 0.3671208620071411
+    }
+  ]
+}

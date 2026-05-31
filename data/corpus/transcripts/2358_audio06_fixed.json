@@ -1,0 +1,37 @@
+{
+  "text": " Uri du orange transport min jet dah ilah Madinah Gordon",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Uri du orange transport min jet dah ilah Madinah Gordon",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        7671,
+        5495,
+        923,
+        14452,
+        16800,
+        1930,
+        545,
+        5326,
+        259,
+        545,
+        460,
+        765,
+        266,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9097528959575453,
+      "compression_ratio": 0.9166666666666666,
+      "no_speech_prob": 0.4051133692264557
+    }
+  ]
+}

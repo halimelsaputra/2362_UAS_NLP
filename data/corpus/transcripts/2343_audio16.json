@@ -1,0 +1,41 @@
+{
+  "text": " Guide aku cara pilih hotel di Merkah dekat haram dengan budget terbatas.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.4,
+      "text": " Guide aku cara pilih hotel di Merkah dekat haram dengan budget terbatas.",
+      "tokens": [
+        50364,
+        18727,
+        21093,
+        10962,
+        280,
+        2312,
+        71,
+        7622,
+        1026,
+        6124,
+        37605,
+        368,
+        20876,
+        2233,
+        335,
+        13877,
+        4706,
+        1796,
+        11980,
+        296,
+        13,
+        50634
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.28273758680924127,
+      "compression_ratio": 1.0434782608695652,
+      "no_speech_prob": 0.034567996859550476
+    }
+  ]
+}

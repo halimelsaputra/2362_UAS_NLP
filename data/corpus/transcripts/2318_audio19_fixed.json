@@ -1,0 +1,36 @@
+{
+  "text": " Akhianan saya bingung mulai dari mana untuk umrah",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.32,
+      "text": " Akhianan saya bingung mulai dari mana untuk umrah",
+      "tokens": [
+        50364,
+        9629,
+        71,
+        952,
+        282,
+        9160,
+        272,
+        278,
+        1063,
+        14077,
+        1301,
+        15597,
+        21225,
+        12711,
+        1105,
+        15688,
+        50630
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32132800420125324,
+      "compression_ratio": 0.9074074074074074,
+      "no_speech_prob": 0.4456675052642822
+    }
+  ]
+}

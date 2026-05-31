@@ -1,0 +1,37 @@
+{
+  "text": " Uridu arrange transport Minjendah ila Madinah Gadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uridu arrange transport Minjendah ila Madinah Gadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        9424,
+        5495,
+        2829,
+        73,
+        521,
+        545,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        460,
+        11338,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5352944323891088,
+      "compression_ratio": 0.8947368421052632,
+      "no_speech_prob": 0.2851487696170807
+    }
+  ]
+}

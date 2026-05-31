@@ -1,0 +1,8 @@
+openai-whisper
+fastapi
+uvicorn
+python-dotenv
+google-genai
+ffmpeg-python
+gTTS
+python-multipart

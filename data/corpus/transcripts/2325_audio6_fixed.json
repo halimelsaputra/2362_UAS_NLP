@@ -1,0 +1,36 @@
+{
+  "text": " Uridu orange transport menjedah ilang Adina Khadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu orange transport menjedah ilang Adina Khadan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        7671,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        656,
+        1999,
+        1426,
+        11681,
+        11338,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6599800851609972,
+      "compression_ratio": 0.8771929824561403,
+      "no_speech_prob": 0.12565603852272034
+    }
+  ]
+}

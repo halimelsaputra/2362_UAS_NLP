@@ -1,0 +1,35 @@
+{
+  "text": " Uridu Range Transport dari Jeddah ke Madinah Hoden",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu Range Transport dari Jeddah ke Madinah Hoden",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        33778,
+        22309,
+        15597,
+        27076,
+        40232,
+        803,
+        5326,
+        259,
+        545,
+        389,
+        33482,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4088564199559829,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.20513761043548584
+    }
+  ]
+}

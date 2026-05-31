@@ -1,0 +1,41 @@
+{
+  "text": " Bisa bantu aku menginjau transport dari Jeddah ke Madinah besok?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Bisa bantu aku menginjau transport dari Jeddah ke Madinah besok?",
+      "tokens": [
+        50364,
+        363,
+        3837,
+        272,
+        47846,
+        21093,
+        1706,
+        1494,
+        73,
+        1459,
+        5495,
+        15597,
+        27076,
+        40232,
+        803,
+        5326,
+        259,
+        545,
+        4097,
+        453,
+        30,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.684423653975777,
+      "compression_ratio": 0.9696969696969697,
+      "no_speech_prob": 0.204403355717659
+    }
+  ]
+}

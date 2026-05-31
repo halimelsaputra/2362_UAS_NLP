@@ -1,0 +1,37 @@
+{
+  "text": " Uridu arrange transport minjidda ila Madinah Khadan",
+  "language": "jw",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.0,
+      "text": " Uridu arrange transport minjidda ila Madinah Khadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        9424,
+        5495,
+        923,
+        73,
+        327,
+        2675,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        11681,
+        11338,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6941079089516088,
+      "compression_ratio": 0.9107142857142857,
+      "no_speech_prob": 0.3938840925693512
+    }
+  ]
+}

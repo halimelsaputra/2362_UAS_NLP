@@ -1,0 +1,37 @@
+{
+  "text": " Uri dukur transport menjadilah Madinah Wadan.",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Uri dukur transport menjadilah Madinah Wadan.",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        74,
+        374,
+        5495,
+        1706,
+        73,
+        345,
+        45014,
+        5326,
+        259,
+        545,
+        343,
+        11338,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7581129576030531,
+      "compression_ratio": 0.8490566037735849,
+      "no_speech_prob": 0.524509072303772
+    }
+  ]
+}

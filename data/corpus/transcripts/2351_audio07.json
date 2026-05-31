@@ -1,0 +1,45 @@
+{
+  "text": " Buk flight ke Jeddah lalu lanjut ke Madinah. Skedul terbaik kapan?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Buk flight ke Jeddah lalu lanjut ke Madinah. Skedul terbaik kapan?",
+      "tokens": [
+        50364,
+        363,
+        2034,
+        7018,
+        803,
+        27076,
+        40232,
+        287,
+        4929,
+        9326,
+        44090,
+        803,
+        5326,
+        259,
+        545,
+        13,
+        7324,
+        292,
+        425,
+        1796,
+        4231,
+        1035,
+        350,
+        3140,
+        30,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3738120750144676,
+      "compression_ratio": 0.9428571428571428,
+      "no_speech_prob": 0.3415429890155792
+    }
+  ]
+}

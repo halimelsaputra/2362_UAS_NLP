@@ -1,0 +1,34 @@
+{
+  "text": " Can you help aku arrange transport dari Jeddah ke Marina Tomorrow?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Can you help aku arrange transport dari Jeddah ke Marina Tomorrow?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        21093,
+        9424,
+        5495,
+        15597,
+        27076,
+        40232,
+        803,
+        35310,
+        17499,
+        30,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3771143853664398,
+      "compression_ratio": 0.9428571428571428,
+      "no_speech_prob": 0.19098000228405
+    }
+  ]
+}

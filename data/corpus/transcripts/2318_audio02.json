@@ -1,0 +1,36 @@
+{
+  "text": " Aku butuh travel umrah simpel tapi include Madinah Pisin",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku butuh travel umrah simpel tapi include Madinah Pisin",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        3147,
+        1105,
+        15688,
+        1034,
+        20071,
+        23901,
+        4090,
+        5326,
+        259,
+        545,
+        430,
+        33787,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4523780081007216,
+      "compression_ratio": 0.9032258064516129,
+      "no_speech_prob": 0.3368111848831177
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport menjedah ilamadina Gadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.5,
+      "text": " Uridu Range Transport menjedah ilamadina Gadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        335,
+        345,
+        1426,
+        460,
+        11338,
+        50689
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6787085003323026,
+      "compression_ratio": 0.8518518518518519,
+      "no_speech_prob": 0.1401401311159134
+    }
+  ]
+}

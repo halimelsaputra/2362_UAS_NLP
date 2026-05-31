@@ -1,0 +1,38 @@
+{
+  "text": " Uridu Orange Transpars Menjedah Ila Madinah dan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu Orange Transpars Menjedah Ila Madinah dan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        17106,
+        6531,
+        79,
+        685,
+        6685,
+        73,
+        292,
+        545,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        3277,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8469941139221191,
+      "compression_ratio": 0.8545454545454545,
+      "no_speech_prob": 0.25733324885368347
+    }
+  ]
+}

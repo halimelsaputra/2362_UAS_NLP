@@ -1,0 +1,38 @@
+{
+  "text": " uridu restoran spart menjika ilam adina hukaden",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " uridu restoran spart menjika ilam adina hukaden",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        46594,
+        282,
+        637,
+        446,
+        1706,
+        73,
+        5439,
+        1930,
+        335,
+        614,
+        1426,
+        276,
+        2034,
+        14771,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9818055152893066,
+      "compression_ratio": 0.94,
+      "no_speech_prob": 0.5618124604225159
+    }
+  ]
+}

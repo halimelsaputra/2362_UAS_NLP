@@ -1,0 +1,35 @@
+{
+  "text": " Uridu Range Transport Minjeddah Ilamadina Wadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uridu Range Transport Minjeddah Ilamadina Wadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        2829,
+        40543,
+        40232,
+        286,
+        4326,
+        345,
+        1426,
+        343,
+        11338,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8713202756993911,
+      "compression_ratio": 0.8545454545454545,
+      "no_speech_prob": 0.5842344164848328
+    }
+  ]
+}

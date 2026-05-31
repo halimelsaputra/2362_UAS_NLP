@@ -1,0 +1,42 @@
+{
+  "text": " tolong bawa checklist persiapan umrah termasuk barang wajib di bawah",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.44,
+      "text": " tolong bawa checklist persiapan umrah termasuk barang wajib di bawah",
+      "tokens": [
+        50364,
+        281,
+        13025,
+        272,
+        10449,
+        30357,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        1433,
+        296,
+        2034,
+        2159,
+        656,
+        261,
+        1805,
+        897,
+        1026,
+        40463,
+        545,
+        50636
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29368295272191364,
+      "compression_ratio": 1.0461538461538462,
+      "no_speech_prob": 0.11318233609199524
+    }
+  ]
+}

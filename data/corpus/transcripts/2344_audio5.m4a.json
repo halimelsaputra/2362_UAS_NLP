@@ -1,0 +1,127 @@
+{
+  "text": " Ya Aki, uridu book flight ilajadah Al-Usbu'an Al-Qadim Hal bisa bantu ajidah Afdal skedul wari latan Mubashirah?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.44,
+      "text": " Ya Aki, uridu book flight ilajadah",
+      "tokens": [
+        50364,
+        6080,
+        316,
+        2984,
+        11,
+        4038,
+        327,
+        84,
+        1446,
+        7018,
+        1930,
+        1805,
+        345,
+        545,
+        50536
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5595352440549616,
+      "compression_ratio": 1.108910891089109,
+      "no_speech_prob": 0.056005459278821945
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.44,
+      "end": 5.44,
+      "text": " Al-Usbu'an Al-Qadim",
+      "tokens": [
+        50536,
+        967,
+        12,
+        29211,
+        6021,
+        6,
+        282,
+        967,
+        12,
+        48,
+        345,
+        332,
+        50636
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5595352440549616,
+      "compression_ratio": 1.108910891089109,
+      "no_speech_prob": 0.056005459278821945
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.44,
+      "end": 7.44,
+      "text": " Hal bisa bantu ajidah Afdal",
+      "tokens": [
+        50636,
+        13896,
+        14386,
+        272,
+        47846,
+        17680,
+        327,
+        545,
+        3325,
+        36694,
+        50736
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5595352440549616,
+      "compression_ratio": 1.108910891089109,
+      "no_speech_prob": 0.056005459278821945
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.44,
+      "end": 9.44,
+      "text": " skedul wari latan",
+      "tokens": [
+        50736,
+        1110,
+        292,
+        425,
+        1516,
+        72,
+        287,
+        25649,
+        50836
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5595352440549616,
+      "compression_ratio": 1.108910891089109,
+      "no_speech_prob": 0.056005459278821945
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.44,
+      "end": 11.44,
+      "text": " Mubashirah?",
+      "tokens": [
+        50836,
+        376,
+        836,
+        1299,
+        347,
+        545,
+        30,
+        50936
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5595352440549616,
+      "compression_ratio": 1.108910891089109,
+      "no_speech_prob": 0.056005459278821945
+    }
+  ]
+}

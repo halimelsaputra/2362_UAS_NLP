@@ -1,0 +1,38 @@
+{
+  "text": " Jelaskan step by step cara booking flight ke Jeddah secara online.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " Jelaskan step by step cara booking flight ke Jeddah secara online.",
+      "tokens": [
+        50364,
+        508,
+        338,
+        3863,
+        282,
+        1823,
+        538,
+        1823,
+        10962,
+        34424,
+        7018,
+        803,
+        27076,
+        40232,
+        907,
+        2419,
+        2950,
+        13,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.26295742988586424,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.09680497646331787
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "text": " Aku mau book fly ke Jedah minggu depan, bisa bantu schedule",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Aku mau book fly ke Jedah minggu depan, bisa bantu schedule",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        1446,
+        3603,
+        803,
+        27076,
+        545,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        11,
+        14386,
+        272,
+        47846,
+        7567,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3883247375488281,
+      "compression_ratio": 0.9076923076923077,
+      "no_speech_prob": 0.1782953292131424
+    }
+  ]
+}

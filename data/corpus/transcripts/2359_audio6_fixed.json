@@ -1,0 +1,36 @@
+{
+  "text": " Uri du arrange transport min jet dah ilah Madinah wadan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uri du arrange transport min jet dah ilah Madinah wadan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        9424,
+        5495,
+        923,
+        14452,
+        16800,
+        1930,
+        545,
+        5326,
+        259,
+        545,
+        261,
+        11338,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9255168702867296,
+      "compression_ratio": 0.9322033898305084,
+      "no_speech_prob": 0.4675414562225342
+    }
+  ]
+}

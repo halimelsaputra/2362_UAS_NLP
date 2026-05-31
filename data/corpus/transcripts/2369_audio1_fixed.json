@@ -1,0 +1,63 @@
+{
+  "text": " Kami akan buka penerbangan ke Jeddah minggu depan. Kami akan membantu jadual.",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Kami akan buka penerbangan ke Jeddah minggu depan.",
+      "tokens": [
+        50364,
+        591,
+        4526,
+        16281,
+        758,
+        2330,
+        3435,
+        260,
+        65,
+        17017,
+        803,
+        27076,
+        40232,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        13,
+        50514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7190783619880676,
+      "compression_ratio": 1.1159420289855073,
+      "no_speech_prob": 0.41588011384010315
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.0,
+      "end": 4.0,
+      "text": " Kami akan membantu jadual.",
+      "tokens": [
+        50514,
+        591,
+        4526,
+        16281,
+        27942,
+        47846,
+        361,
+        345,
+        901,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7190783619880676,
+      "compression_ratio": 1.1159420289855073,
+      "no_speech_prob": 0.41588011384010315
+    }
+  ]
+}

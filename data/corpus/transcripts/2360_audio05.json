@@ -1,0 +1,70 @@
+{
+  "text": " Ya, aku ingin buka pesawat ke Jeddah pada bulan esok. Bisa membantu jadual dan perjalanan yang lebih baik?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Ya, aku ingin buka pesawat ke Jeddah pada bulan esok.",
+      "tokens": [
+        50364,
+        6080,
+        11,
+        21093,
+        3957,
+        259,
+        758,
+        2330,
+        9262,
+        38036,
+        803,
+        27076,
+        40232,
+        26069,
+        6493,
+        282,
+        785,
+        453,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9591161287747897,
+      "compression_ratio": 1.1397849462365592,
+      "no_speech_prob": 0.481795072555542
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.0,
+      "end": 9.0,
+      "text": " Bisa membantu jadual dan perjalanan yang lebih baik?",
+      "tokens": [
+        50614,
+        363,
+        3837,
+        27942,
+        47846,
+        361,
+        345,
+        901,
+        3277,
+        680,
+        73,
+        14163,
+        282,
+        5581,
+        20451,
+        34867,
+        30,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9591161287747897,
+      "compression_ratio": 1.1397849462365592,
+      "no_speech_prob": 0.481795072555542
+    }
+  ]
+}

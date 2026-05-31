@@ -1,0 +1,37 @@
+{
+  "text": " Uridu range transport Min Jeddah ila Madinah Wodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uridu range transport Min Jeddah ila Madinah Wodan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        3613,
+        5495,
+        2829,
+        27076,
+        40232,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        343,
+        378,
+        282,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6874879535875822,
+      "compression_ratio": 0.8771929824561403,
+      "no_speech_prob": 0.29154664278030396
+    }
+  ]
+}

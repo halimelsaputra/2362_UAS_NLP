@@ -1,0 +1,38 @@
+{
+  "text": " uridu rins transport Minjidah ilam adinah Gadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " uridu rins transport Minjidah ilam adinah Gadan",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        367,
+        1292,
+        5495,
+        2829,
+        73,
+        327,
+        545,
+        1930,
+        335,
+        614,
+        259,
+        545,
+        460,
+        11338,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7840228080749512,
+      "compression_ratio": 0.9038461538461539,
+      "no_speech_prob": 0.19548843801021576
+    }
+  ]
+}

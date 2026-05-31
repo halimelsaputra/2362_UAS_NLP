@@ -1,0 +1,33 @@
+{
+  "text": " How to prepare dagumen umrah dari Indonesia dengan benar",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " How to prepare dagumen umrah dari Indonesia dengan benar",
+      "tokens": [
+        50364,
+        1012,
+        281,
+        5940,
+        15460,
+        16988,
+        1105,
+        15688,
+        15597,
+        16879,
+        13877,
+        3271,
+        289,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4911645253499349,
+      "compression_ratio": 0.9655172413793104,
+      "no_speech_prob": 0.22035430371761322
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "text": " Aku butuh travel umrah simple tapi include Madinah Visit.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.0,
+      "text": " Aku butuh travel umrah simple tapi include Madinah Visit.",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        3147,
+        1105,
+        15688,
+        2199,
+        23901,
+        4090,
+        5326,
+        259,
+        545,
+        24548,
+        13,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.281923630658318,
+      "compression_ratio": 0.890625,
+      "no_speech_prob": 0.13140781223773956
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "text": " Menurut kamu, belajar bahasa Arab itu susah enggak untuk pemula?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 8.0,
+      "text": " Menurut kamu, belajar bahasa Arab itu susah enggak untuk pemula?",
+      "tokens": [
+        50364,
+        6685,
+        374,
+        325,
+        20705,
+        11,
+        312,
+        875,
+        10150,
+        12913,
+        9994,
+        8625,
+        9032,
+        3291,
+        545,
+        465,
+        24116,
+        12711,
+        47690,
+        3780,
+        30,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22145569842794668,
+      "compression_ratio": 0.9696969696969697,
+      "no_speech_prob": 0.4706307351589203
+    }
+  ]
+}

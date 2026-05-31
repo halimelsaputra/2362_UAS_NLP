@@ -1,0 +1,43 @@
+{
+  "text": " Tolong buat cek please persiapan umrah termasuk barang wajib di bawah",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 8.0,
+      "text": " Tolong buat cek please persiapan umrah termasuk barang wajib di bawah",
+      "tokens": [
+        50364,
+        21402,
+        556,
+        22186,
+        269,
+        916,
+        1767,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        1433,
+        296,
+        2034,
+        2159,
+        656,
+        261,
+        1805,
+        897,
+        1026,
+        40463,
+        545,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31396190643310545,
+      "compression_ratio": 1.0615384615384615,
+      "no_speech_prob": 0.1002328023314476
+    }
+  ]
+}

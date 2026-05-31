@@ -1,0 +1,38 @@
+{
+  "text": " Aku butuh trancell umrah simple tapi include Madinah Viscid",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Aku butuh trancell umrah simple tapi include Madinah Viscid",
+      "tokens": [
+        50364,
+        41120,
+        457,
+        3232,
+        504,
+        719,
+        285,
+        1105,
+        15688,
+        2199,
+        23901,
+        4090,
+        5326,
+        259,
+        545,
+        691,
+        5606,
+        327,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8648303985595703,
+      "compression_ratio": 0.9365079365079365,
+      "no_speech_prob": 0.3103142976760864
+    }
+  ]
+}

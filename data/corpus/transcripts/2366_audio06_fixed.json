@@ -1,0 +1,38 @@
+{
+  "text": " Uri 2 range transport menjad dah ilang Madinahakwadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uri 2 range transport menjad dah ilang Madinahakwadan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        568,
+        3613,
+        5495,
+        1706,
+        73,
+        345,
+        16800,
+        1930,
+        656,
+        5326,
+        259,
+        545,
+        514,
+        86,
+        11338,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9403823852539063,
+      "compression_ratio": 0.8833333333333333,
+      "no_speech_prob": 0.7837951183319092
+    }
+  ]
+}

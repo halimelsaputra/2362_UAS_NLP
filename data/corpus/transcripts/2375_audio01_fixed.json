@@ -1,0 +1,42 @@
+{
+  "text": " Aku mau buka penerbangan ke Jeddah. Minggu depan bisa bantu schedule.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.0,
+      "text": " Aku mau buka penerbangan ke Jeddah. Minggu depan bisa bantu schedule.",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        758,
+        2330,
+        3435,
+        260,
+        65,
+        17017,
+        803,
+        27076,
+        40232,
+        13,
+        19352,
+        2794,
+        1367,
+        282,
+        14386,
+        272,
+        47846,
+        7567,
+        13,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.46488773822784424,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.12344415485858917
+    }
+  ]
+}

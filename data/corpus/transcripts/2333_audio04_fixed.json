@@ -1,0 +1,43 @@
+{
+  "text": " jelaskan langkah-langkah-langkah cara memainkan Visa Saudi dengan benar",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.76,
+      "text": " jelaskan langkah-langkah-langkah cara memainkan Visa Saudi dengan benar",
+      "tokens": [
+        50364,
+        361,
+        338,
+        3863,
+        282,
+        2265,
+        37605,
+        12,
+        25241,
+        37605,
+        12,
+        25241,
+        37605,
+        10962,
+        1334,
+        64,
+        475,
+        282,
+        44907,
+        18121,
+        13877,
+        3271,
+        289,
+        50702
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5948160552978515,
+      "compression_ratio": 1.126984126984127,
+      "no_speech_prob": 0.08232256025075912
+    }
+  ]
+}

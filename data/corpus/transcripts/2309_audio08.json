@@ -1,0 +1,38 @@
+{
+  "text": " Uridu schedule trip dari Jeddah ke Mekah besok pagi.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.7600000000000002,
+      "text": " Uridu schedule trip dari Jeddah ke Mekah besok pagi.",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        7567,
+        4931,
+        15597,
+        27076,
+        40232,
+        803,
+        376,
+        916,
+        545,
+        4097,
+        453,
+        11812,
+        72,
+        13,
+        50552
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2927903413772583,
+      "compression_ratio": 0.8666666666666667,
+      "no_speech_prob": 0.06854546815156937
+    }
+  ]
+}

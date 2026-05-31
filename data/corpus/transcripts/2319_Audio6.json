@@ -1,0 +1,37 @@
+{
+  "text": " Uridu arrange transport menjedah ilam adina hodan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Uridu arrange transport menjedah ilam adina hodan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        9424,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        335,
+        614,
+        1426,
+        276,
+        378,
+        282,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7736652273880807,
+      "compression_ratio": 0.9074074074074074,
+      "no_speech_prob": 0.144642636179924
+    }
+  ]
+}

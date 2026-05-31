@@ -1,0 +1,37 @@
+{
+  "text": " Udhidu Range Transport Minjida ilam Madinahada",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Udhidu Range Transport Minjida ilam Madinahada",
+      "tokens": [
+        50364,
+        624,
+        67,
+        71,
+        327,
+        84,
+        33778,
+        22309,
+        2829,
+        73,
+        2887,
+        1930,
+        335,
+        5326,
+        259,
+        545,
+        1538,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.69670611933658,
+      "compression_ratio": 0.8518518518518519,
+      "no_speech_prob": 0.3053470253944397
+    }
+  ]
+}

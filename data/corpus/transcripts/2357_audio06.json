@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport Min Jeddah Ila Madinah Rodan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Uridu Range Transport Min Jeddah Ila Madinah Rodan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        33778,
+        22309,
+        2829,
+        27076,
+        40232,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        11097,
+        282,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49800602595011395,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.5568097829818726
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "text": " Ya aku meluk conversationJPN Kunting, Life hepat Daniner, Yangasonral Tidak рольdirS� grief話 Tidak adalah kunci, Kecil dan free falling",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0200000000000005,
+      "text": " Ya aku meluk conversationJPN Kunting, Life hepat Daniner,",
+      "tokens": [
+        50364,
+        6080,
+        21093,
+        4795,
+        2034,
+        3761,
+        41,
+        15466,
+        591,
+        14559,
+        11,
+        7720,
+        26299,
+        267,
+        3394,
+        4564,
+        11,
+        50665
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -6.0055871103324145,
+      "compression_ratio": 1.0592592592592593,
+      "no_speech_prob": 0.3980102837085724
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.6000000000000005,
+      "end": 11.08,
+      "text": " Yangasonral Tidak рольdirS� grief話",
+      "tokens": [
+        50694,
+        11978,
+        1258,
+        2155,
+        314,
+        327,
+        514,
+        49189,
+        35043,
+        50,
+        2900,
+        18998,
+        11103,
+        50918
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -6.0055871103324145,
+      "compression_ratio": 1.0592592592592593,
+      "no_speech_prob": 0.3980102837085724
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 19.02,
+      "end": 22.62,
+      "text": " Tidak adalah kunci,",
+      "tokens": [
+        51315,
+        314,
+        327,
+        514,
+        23555,
+        8215,
+        537,
+        11,
+        51495
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -6.0055871103324145,
+      "compression_ratio": 1.0592592592592593,
+      "no_speech_prob": 0.3980102837085724
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 23.580000000000002,
+      "end": 28.46,
+      "text": " Kecil dan free falling",
+      "tokens": [
+        51543,
+        591,
+        3045,
+        388,
+        3277,
+        1737,
+        7440,
+        51787
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -6.0055871103324145,
+      "compression_ratio": 1.0592592592592593,
+      "no_speech_prob": 0.3980102837085724
+    }
+  ]
+}

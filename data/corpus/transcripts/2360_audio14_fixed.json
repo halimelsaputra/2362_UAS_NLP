@@ -1,0 +1,35 @@
+{
+  "text": " How to prepare Dokumen Umbroh dari Indonesia dengan benar",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " How to prepare Dokumen Umbroh dari Indonesia dengan benar",
+      "tokens": [
+        50364,
+        1012,
+        281,
+        5940,
+        29768,
+        16988,
+        624,
+        2504,
+        340,
+        71,
+        15597,
+        16879,
+        13877,
+        3271,
+        289,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4011673927307129,
+      "compression_ratio": 0.9047619047619048,
+      "no_speech_prob": 0.3404025137424469
+    }
+  ]
+}

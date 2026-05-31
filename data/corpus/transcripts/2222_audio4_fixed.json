@@ -1,0 +1,33 @@
+{
+  "text": " Explain step by step cara apply visas OD dengan benar.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Explain step by step cara apply visas OD dengan benar.",
+      "tokens": [
+        50364,
+        39574,
+        1823,
+        538,
+        1823,
+        10962,
+        3079,
+        45922,
+        48447,
+        13877,
+        3271,
+        289,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5053744951883952,
+      "compression_ratio": 0.9473684210526315,
+      "no_speech_prob": 0.25899723172187805
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "text": " Uri du arrange transport, minjit ga ila Madinah Kodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uri du arrange transport, minjit ga ila Madinah Kodan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        9424,
+        5495,
+        11,
+        923,
+        73,
+        270,
+        5959,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        591,
+        378,
+        282,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9443699064708891,
+      "compression_ratio": 0.8833333333333333,
+      "no_speech_prob": 0.6068960428237915
+    }
+  ]
+}

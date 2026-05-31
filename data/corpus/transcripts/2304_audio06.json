@@ -1,0 +1,36 @@
+{
+  "text": " uridu Range Transport Minjid dah ilamadina Koden",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " uridu Range Transport Minjid dah ilamadina Koden",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        33778,
+        22309,
+        2829,
+        73,
+        327,
+        16800,
+        1930,
+        335,
+        345,
+        1426,
+        591,
+        33482,
+        50614
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.9783192740546333,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 0.46664488315582275
+    }
+  ]
+}

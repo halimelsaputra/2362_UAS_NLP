@@ -1,0 +1,27 @@
+{
+  "text": " Medinggal ternowat",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Medinggal ternowat",
+      "tokens": [
+        50364,
+        376,
+        9794,
+        9800,
+        1796,
+        3785,
+        267,
+        50614
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.339624192979601,
+      "compression_ratio": 0.6923076923076923,
+      "no_speech_prob": 0.21892371773719788
+    }
+  ]
+}

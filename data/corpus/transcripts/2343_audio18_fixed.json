@@ -1,0 +1,38 @@
+{
+  "text": " I will upper hand dengan persiapan umrah. Ada tips sederhana.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.5,
+      "text": " I will upper hand dengan persiapan umrah. Ada tips sederhana.",
+      "tokens": [
+        50364,
+        286,
+        486,
+        6597,
+        1011,
+        13877,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        13,
+        32276,
+        6082,
+        9643,
+        260,
+        39907,
+        13,
+        50639
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3253276586532593,
+      "compression_ratio": 0.953125,
+      "no_speech_prob": 0.10470101237297058
+    }
+  ]
+}

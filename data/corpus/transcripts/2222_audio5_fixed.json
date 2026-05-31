@@ -1,0 +1,36 @@
+{
+  "text": " Ya, aku mengawal omongan shouldah installer untuk aficeless",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 19.76,
+      "text": " Ya, aku mengawal omongan shouldah installer untuk aficeless",
+      "tokens": [
+        50364,
+        6080,
+        11,
+        21093,
+        15330,
+        1607,
+        304,
+        3406,
+        556,
+        282,
+        820,
+        545,
+        46620,
+        12711,
+        3238,
+        41817,
+        51352
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.7644103200812085,
+      "compression_ratio": 0.9516129032258065,
+      "no_speech_prob": 0.4490523040294647
+    }
+  ]
+}

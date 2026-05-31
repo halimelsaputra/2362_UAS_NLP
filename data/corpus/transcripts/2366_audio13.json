@@ -1,0 +1,35 @@
+{
+  "text": " jelaskan step by step cara booking flight gadget dah secara online",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.44,
+      "text": " jelaskan step by step cara booking flight gadget dah secara online",
+      "tokens": [
+        50364,
+        361,
+        32098,
+        5225,
+        1823,
+        538,
+        1823,
+        10962,
+        34424,
+        7018,
+        38090,
+        16800,
+        907,
+        2419,
+        2950,
+        50686
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.46538131377276254,
+      "compression_ratio": 1.0476190476190477,
+      "no_speech_prob": 0.07035771012306213
+    }
+  ]
+}

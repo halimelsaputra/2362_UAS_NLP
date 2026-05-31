@@ -1,0 +1,37 @@
+{
+  "text": " Uridu Arrange Transport Min Jeddah Ila Madinah Wadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uridu Arrange Transport Min Jeddah Ila Madinah Wadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        1587,
+        14521,
+        22309,
+        2829,
+        27076,
+        40232,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        343,
+        11338,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.696552226417943,
+      "compression_ratio": 0.8666666666666667,
+      "no_speech_prob": 0.6705978512763977
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "text": " Aku mau book flight ke jadah minggu depan. Bisa bantu schedule?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku mau book flight ke jadah minggu depan. Bisa bantu schedule?",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        1446,
+        7018,
+        803,
+        361,
+        345,
+        545,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        13,
+        363,
+        3837,
+        272,
+        47846,
+        7567,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3348176790320355,
+      "compression_ratio": 0.9545454545454546,
+      "no_speech_prob": 0.258767306804657
+    }
+  ]
+}

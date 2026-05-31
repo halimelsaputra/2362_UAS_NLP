@@ -1,0 +1,35 @@
+{
+  "text": " Kenapa fasting di Ramadan itu wajib bagi muslim?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Kenapa fasting di Ramadan itu wajib bagi muslim?",
+      "tokens": [
+        50364,
+        8273,
+        7961,
+        22371,
+        1026,
+        39848,
+        9032,
+        261,
+        1805,
+        897,
+        3411,
+        72,
+        1038,
+        4197,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24192136876723347,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 0.3033444881439209
+    }
+  ]
+}

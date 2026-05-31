@@ -1,0 +1,45 @@
+{
+  "text": " Tolong buat ceklis persiapan umrah termasuk barang wajib di bawah.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Tolong buat ceklis persiapan umrah termasuk barang wajib di bawah.",
+      "tokens": [
+        50364,
+        21402,
+        556,
+        22186,
+        269,
+        916,
+        75,
+        271,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        1433,
+        296,
+        2034,
+        2159,
+        656,
+        261,
+        1805,
+        897,
+        1026,
+        40463,
+        545,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.241699254071271,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.08393285423517227
+    }
+  ]
+}

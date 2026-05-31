@@ -1,0 +1,51 @@
+{
+  "text": " Ya establishing flight to journalists coming next week how to help you with your schedule",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.64,
+      "text": " Ya establishing flight to journalists coming next week",
+      "tokens": [
+        50364,
+        6080,
+        22494,
+        7018,
+        281,
+        19535,
+        1348,
+        958,
+        1243,
+        50596
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -2.939611053466797,
+      "compression_ratio": 1.1265822784810127,
+      "no_speech_prob": 0.2333190143108368
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.64,
+      "end": 10.200000000000001,
+      "text": " how to help you with your schedule",
+      "tokens": [
+        50596,
+        577,
+        281,
+        854,
+        291,
+        365,
+        428,
+        7567,
+        50874
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -2.939611053466797,
+      "compression_ratio": 1.1265822784810127,
+      "no_speech_prob": 0.2333190143108368
+    }
+  ]
+}

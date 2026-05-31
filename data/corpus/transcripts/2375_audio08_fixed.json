@@ -1,0 +1,36 @@
+{
+  "text": " Uri du schedule trip dari Jedah ke Makkah besok pagi",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.6000000000000005,
+      "text": " Uri du schedule trip dari Jedah ke Makkah besok pagi",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        7567,
+        4931,
+        15597,
+        27076,
+        545,
+        803,
+        16576,
+        37605,
+        4097,
+        453,
+        11812,
+        72,
+        50744
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3788409498002794,
+      "compression_ratio": 0.8813559322033898,
+      "no_speech_prob": 0.3339192569255829
+    }
+  ]
+}

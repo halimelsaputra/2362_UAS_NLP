@@ -1,0 +1,34 @@
+{
+  "text": " How to prepare dokumen umrah dari Indonesia dengan benar?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.84,
+      "text": " How to prepare dokumen umrah dari Indonesia dengan benar?",
+      "tokens": [
+        50364,
+        1012,
+        281,
+        5940,
+        25037,
+        16988,
+        1105,
+        15688,
+        15597,
+        16879,
+        13877,
+        3271,
+        289,
+        30,
+        50556
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.36435842514038086,
+      "compression_ratio": 0.9344262295081968,
+      "no_speech_prob": 0.10560709238052368
+    }
+  ]
+}

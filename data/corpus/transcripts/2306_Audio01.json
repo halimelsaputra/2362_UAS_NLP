@@ -1,0 +1,40 @@
+{
+  "text": " Aku mau book flight ke Jadwal minggu depan, bisa bantu schedule?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku mau book flight ke Jadwal minggu depan, bisa bantu schedule?",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        1446,
+        7018,
+        803,
+        508,
+        345,
+        29530,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        11,
+        14386,
+        272,
+        47846,
+        7567,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5858182907104492,
+      "compression_ratio": 0.9411764705882353,
+      "no_speech_prob": 0.1904526799917221
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "text": " Aku nak buka penerbangan ke jalan minggu depan. Bisa bantu schedule?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Aku nak buka penerbangan ke jalan minggu depan. Bisa bantu schedule?",
+      "tokens": [
+        50364,
+        41120,
+        20332,
+        758,
+        2330,
+        3435,
+        260,
+        65,
+        17017,
+        803,
+        361,
+        14163,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        13,
+        363,
+        3837,
+        272,
+        47846,
+        7567,
+        30,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5687756538391113,
+      "compression_ratio": 1.0149253731343284,
+      "no_speech_prob": 0.045770563185214996
+    }
+  ]
+}

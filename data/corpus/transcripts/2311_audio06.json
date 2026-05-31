@@ -1,0 +1,38 @@
+{
+  "text": " Turidu Arren transport Minjidda ila Madinah Radhan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.4,
+      "text": " Turidu Arren transport Minjidda ila Madinah Radhan",
+      "tokens": [
+        50364,
+        5712,
+        327,
+        84,
+        1587,
+        1095,
+        5495,
+        2829,
+        73,
+        327,
+        2675,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        9654,
+        3451,
+        50584
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8374543190002441,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.2081102877855301
+    }
+  ]
+}

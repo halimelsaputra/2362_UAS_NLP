@@ -1,0 +1,39 @@
+{
+  "text": " Aku mau buk flight ke Jeddah, minggu depan bisa bantu schedule",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Aku mau buk flight ke Jeddah, minggu depan bisa bantu schedule",
+      "tokens": [
+        50364,
+        41120,
+        22074,
+        758,
+        74,
+        7018,
+        803,
+        27076,
+        40232,
+        11,
+        275,
+        278,
+        2794,
+        1367,
+        282,
+        14386,
+        272,
+        47846,
+        7567,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39030606406075613,
+      "compression_ratio": 0.96875,
+      "no_speech_prob": 0.3431638479232788
+    }
+  ]
+}

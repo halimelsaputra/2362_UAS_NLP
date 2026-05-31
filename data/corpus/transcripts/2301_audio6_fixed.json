@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport Menjeda Ila Madinahodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Uridu Range Transport Menjeda Ila Madinahodan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        6685,
+        73,
+        8801,
+        286,
+        875,
+        5326,
+        259,
+        545,
+        378,
+        282,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6674319373236762,
+      "compression_ratio": 0.8490566037735849,
+      "no_speech_prob": 0.13958504796028137
+    }
+  ]
+}

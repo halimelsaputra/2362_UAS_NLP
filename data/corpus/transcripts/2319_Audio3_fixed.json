@@ -1,0 +1,37 @@
+{
+  "text": " Can you help aku arrange ramfot dari dia dah ke bandida tomorrow?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Can you help aku arrange ramfot dari dia dah ke bandida tomorrow?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        21093,
+        9424,
+        10211,
+        69,
+        310,
+        15597,
+        6801,
+        16800,
+        803,
+        4116,
+        2887,
+        4153,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6347117173044305,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.009889628738164902
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "text": " uridu range transport Minjid dah ila Madinah Gadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " uridu range transport Minjid dah ila Madinah Gadan",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        3613,
+        5495,
+        2829,
+        73,
+        327,
+        16800,
+        1930,
+        64,
+        5326,
+        259,
+        545,
+        460,
+        11338,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6396725303248355,
+      "compression_ratio": 0.9090909090909091,
+      "no_speech_prob": 0.11733969300985336
+    }
+  ]
+}

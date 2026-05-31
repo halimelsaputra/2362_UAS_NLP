@@ -1,0 +1,43 @@
+{
+  "text": " Bolehkah anda bantu aku mengekori transport dari Jedah ke Madinah esok?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Bolehkah anda bantu aku mengekori transport dari Jedah ke Madinah esok?",
+      "tokens": [
+        50364,
+        3286,
+        14557,
+        37605,
+        21851,
+        272,
+        47846,
+        21093,
+        1706,
+        432,
+        74,
+        7386,
+        5495,
+        15597,
+        27076,
+        545,
+        803,
+        5326,
+        259,
+        545,
+        785,
+        453,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7730895233154297,
+      "compression_ratio": 1.0289855072463767,
+      "no_speech_prob": 0.1261800080537796
+    }
+  ]
+}

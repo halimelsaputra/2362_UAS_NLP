@@ -1,0 +1,23 @@
+{
+  "text": "影 countries",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.32,
+      "text": "影 countries",
+      "tokens": [
+        50364,
+        16820,
+        3517,
+        50630
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.900242614746094,
+      "compression_ratio": 0.6190476190476191,
+      "no_speech_prob": 0.4490523040294647
+    }
+  ]
+}

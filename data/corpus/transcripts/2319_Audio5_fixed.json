@@ -1,0 +1,44 @@
+{
+  "text": " Seakjar AAA kami datang ke J changes Economisa yang setone ucapan Wheels ke J ke",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.62,
+      "end": 25.84,
+      "text": " Seakjar AAA kami datang ke J changes Economisa yang setone ucapan Wheels ke J ke",
+      "tokens": [
+        50395,
+        1100,
+        514,
+        10150,
+        34347,
+        350,
+        4526,
+        1137,
+        656,
+        803,
+        508,
+        2962,
+        14821,
+        3837,
+        5581,
+        369,
+        41656,
+        344,
+        496,
+        6040,
+        49372,
+        803,
+        508,
+        803,
+        51656
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.87962962962963,
+      "compression_ratio": 1.0389610389610389,
+      "no_speech_prob": 0.17424799501895905
+    }
+  ]
+}

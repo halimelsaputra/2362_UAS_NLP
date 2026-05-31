@@ -1,0 +1,37 @@
+{
+  "text": " Uridu orang transport Minjetah ilah Madinah Khawdan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Uridu orang transport Minjetah ilah Madinah Khawdan",
+      "tokens": [
+        50364,
+        9533,
+        327,
+        84,
+        17481,
+        5495,
+        2829,
+        7108,
+        545,
+        1930,
+        545,
+        5326,
+        259,
+        545,
+        11681,
+        1607,
+        10312,
+        50714
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.8999826531661185,
+      "compression_ratio": 0.8793103448275862,
+      "no_speech_prob": 0.37771642208099365
+    }
+  ]
+}

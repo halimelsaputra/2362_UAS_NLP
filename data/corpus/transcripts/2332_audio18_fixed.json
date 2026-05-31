@@ -1,0 +1,37 @@
+{
+  "text": " I feel overwhelmed dengan persiapan umrah. Ada tips sederhana?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 9.0,
+      "text": " I feel overwhelmed dengan persiapan umrah. Ada tips sederhana?",
+      "tokens": [
+        50364,
+        286,
+        841,
+        19042,
+        13877,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        13,
+        32276,
+        6082,
+        9643,
+        260,
+        39907,
+        30,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1923586694817794,
+      "compression_ratio": 0.9393939393939394,
+      "no_speech_prob": 0.1012086495757103
+    }
+  ]
+}

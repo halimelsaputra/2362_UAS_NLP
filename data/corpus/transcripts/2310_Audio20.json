@@ -1,0 +1,32 @@
+{
+  "text": " I want to go to Merckah next week.",
+  "language": "yo",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "text": " I want to go to Merckah next week.",
+      "tokens": [
+        50364,
+        286,
+        528,
+        281,
+        352,
+        281,
+        6124,
+        547,
+        545,
+        958,
+        1243,
+        13,
+        50514
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.6005901609148298,
+      "compression_ratio": 0.8717948717948718,
+      "no_speech_prob": 0.019549427554011345
+    }
+  ]
+}

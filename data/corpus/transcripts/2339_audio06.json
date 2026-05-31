@@ -1,0 +1,36 @@
+{
+  "text": " kuridu range transport main jet dah ila madinah ladan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.78,
+      "text": " kuridu range transport main jet dah ila madinah ladan",
+      "tokens": [
+        50364,
+        10072,
+        327,
+        84,
+        3613,
+        5495,
+        2135,
+        14452,
+        16800,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        6632,
+        282,
+        50603
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6461022165086534,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.06832333654165268
+    }
+  ]
+}

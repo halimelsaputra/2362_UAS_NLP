@@ -1,0 +1,36 @@
+{
+  "text": " Can you help aku arrange transport dari Jedah ke Madinah tomorrow?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " Can you help aku arrange transport dari Jedah ke Madinah tomorrow?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        21093,
+        9424,
+        5495,
+        15597,
+        27076,
+        545,
+        803,
+        5326,
+        259,
+        545,
+        4153,
+        30,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3222814136081272,
+      "compression_ratio": 0.9565217391304348,
+      "no_speech_prob": 0.2763903737068176
+    }
+  ]
+}

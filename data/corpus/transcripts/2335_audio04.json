@@ -1,0 +1,35 @@
+{
+  "text": " It's blind step by step cara apply visa Saudi dengan benar.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " It's blind step by step cara apply visa Saudi dengan benar.",
+      "tokens": [
+        50364,
+        467,
+        311,
+        6865,
+        1823,
+        538,
+        1823,
+        10962,
+        3079,
+        18589,
+        18121,
+        13877,
+        3271,
+        289,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3816469977883732,
+      "compression_ratio": 0.9516129032258065,
+      "no_speech_prob": 0.05694867670536041
+    }
+  ]
+}

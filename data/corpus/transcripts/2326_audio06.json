@@ -1,0 +1,39 @@
+{
+  "text": " uridu rand transport menjedah ilam adinah kodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " uridu rand transport menjedah ilam adinah kodan",
+      "tokens": [
+        50364,
+        4038,
+        327,
+        84,
+        367,
+        474,
+        5495,
+        1706,
+        73,
+        292,
+        545,
+        1930,
+        335,
+        614,
+        259,
+        545,
+        350,
+        378,
+        282,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7171302977062407,
+      "compression_ratio": 0.94,
+      "no_speech_prob": 0.06343919038772583
+    }
+  ]
+}

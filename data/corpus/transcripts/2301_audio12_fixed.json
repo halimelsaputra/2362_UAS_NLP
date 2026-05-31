@@ -1,0 +1,36 @@
+{
+  "text": " Bagaimana proses visa Saudi untuk omroh dari Indonesia sekarang?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.6000000000000005,
+      "text": " Bagaimana proses visa Saudi untuk omroh dari Indonesia sekarang?",
+      "tokens": [
+        50364,
+        363,
+        9286,
+        36497,
+        582,
+        4201,
+        18589,
+        18121,
+        12711,
+        3406,
+        340,
+        71,
+        15597,
+        16879,
+        29047,
+        30,
+        50694
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3468191623687744,
+      "compression_ratio": 0.9696969696969697,
+      "no_speech_prob": 0.04213166609406471
+    }
+  ]
+}

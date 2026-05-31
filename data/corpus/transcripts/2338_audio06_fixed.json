@@ -1,0 +1,37 @@
+{
+  "text": " Uri 2 Range Transport Minjit Dah ilamadhinah Rodin",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " Uri 2 Range Transport Minjit Dah ilamadhinah Rodin",
+      "tokens": [
+        50364,
+        624,
+        470,
+        568,
+        33778,
+        22309,
+        2829,
+        73,
+        270,
+        36977,
+        1930,
+        335,
+        345,
+        10876,
+        545,
+        11097,
+        259,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8454028681704873,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.21262070536613464
+    }
+  ]
+}

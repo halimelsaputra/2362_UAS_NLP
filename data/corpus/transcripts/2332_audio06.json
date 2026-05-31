@@ -1,0 +1,37 @@
+{
+  "text": " Uri du arrange transport min jedah ila madinah gaddan.",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 8.0,
+      "text": " Uri du arrange transport min jedah ila madinah gaddan.",
+      "tokens": [
+        50364,
+        624,
+        470,
+        1581,
+        9424,
+        5495,
+        923,
+        5232,
+        545,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        21318,
+        10312,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5718665373952765,
+      "compression_ratio": 0.9473684210526315,
+      "no_speech_prob": 0.16225914657115936
+    }
+  ]
+}

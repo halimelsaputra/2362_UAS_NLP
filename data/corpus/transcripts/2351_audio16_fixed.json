@@ -1,0 +1,43 @@
+{
+  "text": " Guide aku cara pilih hotel di Makkah, dekat haram dengan budget terbatas.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Guide aku cara pilih hotel di Makkah, dekat haram dengan budget terbatas.",
+      "tokens": [
+        50364,
+        2694,
+        482,
+        21093,
+        10962,
+        280,
+        2312,
+        71,
+        7622,
+        1026,
+        16576,
+        37605,
+        11,
+        368,
+        20876,
+        2233,
+        335,
+        13877,
+        4706,
+        1796,
+        11980,
+        296,
+        13,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3208412551879883,
+      "compression_ratio": 1.028169014084507,
+      "no_speech_prob": 0.19630327820777893
+    }
+  ]
+}

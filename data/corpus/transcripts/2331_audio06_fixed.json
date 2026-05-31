@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport Menjeda ilam Madinah Gadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": " Uridu Range Transport Menjeda ilam Madinah Gadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        6685,
+        73,
+        8801,
+        1930,
+        335,
+        5326,
+        259,
+        545,
+        460,
+        11338,
+        50589
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6654536989000108,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 0.11994288116693497
+    }
+  ]
+}

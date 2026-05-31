@@ -1,0 +1,39 @@
+{
+  "text": " Jelaskan step by step cara bukin flight ke jendah secara online",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Jelaskan step by step cara bukin flight ke jendah secara online",
+      "tokens": [
+        50364,
+        508,
+        338,
+        3863,
+        282,
+        1823,
+        538,
+        1823,
+        10962,
+        758,
+        5843,
+        7018,
+        803,
+        361,
+        521,
+        545,
+        907,
+        2419,
+        2950,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.36314546494256883,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.04494074359536171
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "text": " Can you help me arrange transport from Jeddah to Madinah tomorrow?",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Can you help me arrange transport from Jeddah to Madinah tomorrow?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        385,
+        9424,
+        5495,
+        490,
+        27076,
+        40232,
+        281,
+        5326,
+        259,
+        545,
+        4153,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31134163008795845,
+      "compression_ratio": 0.9565217391304348,
+      "no_speech_prob": 0.2087787389755249
+    }
+  ]
+}

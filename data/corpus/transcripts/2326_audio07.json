@@ -1,0 +1,44 @@
+{
+  "text": " Book flight ke Jeddah lalu lanjut ke Madinah. Skedul terbaik kapan?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Book flight ke Jeddah lalu lanjut ke Madinah. Skedul terbaik kapan?",
+      "tokens": [
+        50364,
+        9476,
+        7018,
+        803,
+        27076,
+        40232,
+        287,
+        4929,
+        9326,
+        44090,
+        803,
+        5326,
+        259,
+        545,
+        13,
+        7324,
+        292,
+        425,
+        1796,
+        4231,
+        1035,
+        350,
+        3140,
+        30,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3686713438767653,
+      "compression_ratio": 0.9436619718309859,
+      "no_speech_prob": 0.04160657525062561
+    }
+  ]
+}

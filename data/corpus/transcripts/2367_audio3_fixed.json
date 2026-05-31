@@ -1,0 +1,35 @@
+{
+  "text": " Can you help aku arrange transport dari Jeddah ke Bandina tomorrow?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Can you help aku arrange transport dari Jeddah ke Bandina tomorrow?",
+      "tokens": [
+        50364,
+        1664,
+        291,
+        854,
+        21093,
+        9424,
+        5495,
+        15597,
+        27076,
+        40232,
+        803,
+        15462,
+        1426,
+        4153,
+        30,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4307970159194049,
+      "compression_ratio": 0.9852941176470589,
+      "no_speech_prob": 0.20434898138046265
+    }
+  ]
+}

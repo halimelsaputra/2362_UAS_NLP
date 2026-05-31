@@ -1,0 +1,113 @@
+{
+  "text": " Alyon fa wang tak selection Lo ke je ifa No li Base Meanwhile The",
+  "language": "yo",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.84,
+      "text": " Alyon fa wang tak selection",
+      "tokens": [
+        50364,
+        27008,
+        266,
+        2050,
+        261,
+        656,
+        991,
+        9450,
+        50456
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.84,
+      "end": 2.68,
+      "text": " Lo ke je ifa",
+      "tokens": [
+        50456,
+        6130,
+        803,
+        1506,
+        498,
+        64,
+        50498
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.68,
+      "end": 4.62,
+      "text": " No li",
+      "tokens": [
+        50498,
+        883,
+        375,
+        50595
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.62,
+      "end": 10.34,
+      "text": " Base",
+      "tokens": [
+        50595,
+        21054,
+        50881
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.34,
+      "end": 11.92,
+      "text": " Meanwhile",
+      "tokens": [
+        50881,
+        13879,
+        50960
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 11.92,
+      "end": 27.54,
+      "text": " The",
+      "tokens": [
+        50960,
+        440,
+        51741
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.112626598727319,
+      "compression_ratio": 0.9558823529411765,
+      "no_speech_prob": 0.019549427554011345
+    }
+  ]
+}

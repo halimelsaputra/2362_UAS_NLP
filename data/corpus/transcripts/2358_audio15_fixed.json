@@ -1,0 +1,42 @@
+{
+  "text": " Tolong buat checklist persiapan umrah termasuk barang wajib di bawah.",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " Tolong buat checklist persiapan umrah termasuk barang wajib di bawah.",
+      "tokens": [
+        50364,
+        21402,
+        556,
+        22186,
+        30357,
+        868,
+        72,
+        3140,
+        1105,
+        15688,
+        1433,
+        296,
+        2034,
+        2159,
+        656,
+        261,
+        1805,
+        897,
+        1026,
+        40463,
+        545,
+        13,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1622531016667684,
+      "compression_ratio": 1.0147058823529411,
+      "no_speech_prob": 0.06625179201364517
+    }
+  ]
+}

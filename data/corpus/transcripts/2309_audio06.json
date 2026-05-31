@@ -1,0 +1,36 @@
+{
+  "text": " Uridu Range Transport Mincedah ilam Adinahodan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Uridu Range Transport Mincedah ilam Adinahodan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        33778,
+        22309,
+        2829,
+        1232,
+        545,
+        1930,
+        335,
+        1999,
+        259,
+        545,
+        378,
+        282,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5801510810852051,
+      "compression_ratio": 0.8518518518518519,
+      "no_speech_prob": 0.30966654419898987
+    }
+  ]
+}

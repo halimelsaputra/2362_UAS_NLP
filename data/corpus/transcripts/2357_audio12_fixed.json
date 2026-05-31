@@ -1,0 +1,35 @@
+{
+  "text": " Bagaimana proses visa Saudi untuk Umrah dari Indonesia sekarang?",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 8.0,
+      "text": " Bagaimana proses visa Saudi untuk Umrah dari Indonesia sekarang?",
+      "tokens": [
+        50364,
+        363,
+        9286,
+        36497,
+        582,
+        4201,
+        18589,
+        18121,
+        12711,
+        3301,
+        15688,
+        15597,
+        16879,
+        29047,
+        30,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2616765358868767,
+      "compression_ratio": 0.9552238805970149,
+      "no_speech_prob": 0.5070643424987793
+    }
+  ]
+}

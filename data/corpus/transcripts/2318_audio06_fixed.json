@@ -1,0 +1,37 @@
+{
+  "text": " Uridu orange transport, min jeddah ila madinah gadan",
+  "language": "id",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.6000000000000005,
+      "text": " Uridu orange transport, min jeddah ila madinah gadan",
+      "tokens": [
+        50364,
+        624,
+        8558,
+        84,
+        7671,
+        5495,
+        11,
+        923,
+        5232,
+        40232,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        290,
+        11338,
+        50694
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7410745620727539,
+      "compression_ratio": 0.9122807017543859,
+      "no_speech_prob": 0.43476036190986633
+    }
+  ]
+}

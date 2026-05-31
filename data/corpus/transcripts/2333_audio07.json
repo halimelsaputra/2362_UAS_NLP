@@ -1,0 +1,42 @@
+{
+  "text": " BugFlight ke Jeddah lalu lanjut ke Madinah, schedule terbaik kapan",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.28,
+      "text": " BugFlight ke Jeddah lalu lanjut ke Madinah, schedule terbaik kapan",
+      "tokens": [
+        50364,
+        23821,
+        37,
+        2764,
+        803,
+        27076,
+        40232,
+        287,
+        4929,
+        9326,
+        44090,
+        803,
+        5326,
+        259,
+        545,
+        11,
+        7567,
+        1796,
+        4231,
+        1035,
+        350,
+        3140,
+        50628
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47093236446380615,
+      "compression_ratio": 0.9428571428571428,
+      "no_speech_prob": 0.011428505182266235
+    }
+  ]
+}

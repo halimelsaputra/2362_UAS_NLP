@@ -1,0 +1,39 @@
+{
+  "text": " Uri do arrenge transport min jeddah ila madinah kodan",
+  "language": "jw",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.2,
+      "text": " Uri do arrenge transport min jeddah ila madinah kodan",
+      "tokens": [
+        50364,
+        624,
+        470,
+        360,
+        594,
+        1095,
+        432,
+        5495,
+        923,
+        5232,
+        40232,
+        1930,
+        64,
+        5244,
+        259,
+        545,
+        350,
+        378,
+        282,
+        50624
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8191268557593936,
+      "compression_ratio": 0.9464285714285714,
+      "no_speech_prob": 0.6001598238945007
+    }
+  ]
+}
